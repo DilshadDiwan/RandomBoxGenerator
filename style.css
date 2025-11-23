@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+   
+}
+body{
+    overflow: hidden;
+}
+main{
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#btn{
+    background-color: green;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 50px;
+    border: none;
+    cursor: pointer;
+    border-radius:18px ;
+    position: relative;
+    z-index: 9;
+}
+#btn:active{
+    scale: 0.95;
+}
